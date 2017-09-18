@@ -4,11 +4,15 @@ INCOMPLETE - try calucalte according recommended answer to this question https:/
 
 # EV drive requirements
 
-The main requirement is ability to move electric vehicle at speed from 0 to 250 km/h. Acceleration 0-100 km/h should ve lower than 10s. Do it really environmental-friendly it have allow electricity recuperation. What exactly does it mean?
+The main requirement is ability to move electric vehicle at speed from 0 to 250 km/h. Acceleration 0-100 km/h should be lower than 10s. Do it really environmental-friendly it have allow electricity recuperation. What exactly does it mean?
 
 ## What is electric vehicle for purposes of requirements definition?
 
-EV is up to 3500 kg of weight object which is moving on 4 wheels. The moving car is affected by aerodynamic drag, rolling resistance and other but less important forces. At begginig vehicle has to overcome rolling resistance, during the ride it overcomes aeorodynamic drag. Vehicle on move start has to overcome rolling resistance approx. equal to 500 N [[1]] and car moving at 250 km/h speed faces approx. aearodynamic drag of 1800 N [[2]].
+EV is up to 3500 kg of mass which is moving on 4 wheels. By the [most popular answer to this question](https://www.researchgate.net/post/How_can_we_calculate_the_required_torque_to_move_a_massive_object_by_means_of_gear_assembly2) the moving vehicle is affected by rolling resistance, forces due to gradient, aerodynamic drag and inertial force (during acceleration). For next calculations we suppose car equiped with 15''-20'' rims which is 607 - 711 mm overall wheel diameter.
+
+### 
+
+Vehicle on move start has to overcome rolling resistance approx. equal to 500 N [[1]] and car moving at 250 km/h speed faces approx. aearodynamic drag of 1800 N [[2]].
 
 ## What does the speed from 0 to 250 km/h means?
 
